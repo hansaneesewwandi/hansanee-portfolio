@@ -1,265 +1,560 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Hansanee Sewwandi, a Software Engineering undergraduate based in Kandy, Sri Lanka.">
-    <title>Hansanee Sewwandi | Software Engineering Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header class="header">
-        <nav class="navbar container" aria-label="Main navigation">
-            <a class="logo" href="#home">Portfolio<span></span></a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-            <button class="menu-button" id="menuButton" type="button" aria-label="Open navigation menu" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
+    <!--SEO Tags-->
+    <meta
+      name="description"
+      content="Personal portfolio of a Software Engineering Undergraduate showcasing skills, software development projects and professional achievements."
+    />
+    <meta name="robots" content="index, follow" />
+
+    <!--Title Page-->
+    <title>My Portfolio | Undergraduate Software Engineering</title>
+
+    <!--External CSS-->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!--Internal CSS-->
+    <style>
+      .hero-content {
+        animation: fadeInUp 1s ease-out;
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .hero-content {
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="portfolio-layout">
+      <!--Navigation Bar-->
+      <header id="header">
+        <nav class="navbar" aria-label="Main navigation">
+          <!--Nav Links-->
+
+          <!-- Hamburger Menu Button -->
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-controls="nav-menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <ul class="nav-links" id="nav-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+          </ul>
+
+          <a href="#contact" class="nav-contact"> Let's Talk </a>
+        </nav>
+      </header>
+
+      <!--Project Sidebar-->
+      <aside class="profile-sidebar">
+        <h2 class="profile-name">Hansanee Sewwandi</h2>
+
+        <img
+          src="assets/images/profile.jpeg"
+          alt="Profile photo"
+          class="profile-photo"
+        />
+
+        <div class="profile-info">
+          <p class="info-label">Specialization:</p>
+
+          <p>Software Engineering Undergraduate</p>
+        </div>
+
+        <div class="profile-info">
+          <p class="info-label">Based in:</p>
+
+          <p>Sri Lanka</p>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/hansaneesewwandi">
+            <img
+              src="assets/icons/github.svg"
+              class="social-icon white-icon"
+              alt=""
+            />GitHub</a
+          >
+
+          <a href="https://www.linkedin.com/in/hansanee-sewwandi-se/">
+            <img
+              src="assets/icons/linkedin.svg"
+              class="social-icon"
+              alt=""
+            />LinkedIn</a
+          >
+        </div>
+
+        <a href="#contact" class="Connect-btn"> Let's Connect &#8599; </a>
+      </aside>
+
+      <!--Main Content-->
+      <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+          <!-- Decorative Gradient Sphere -->
+          <div class="hero-sphere" aria-hidden="true"></div>
+
+          <!-- Hero Content -->
+          <div class="hero-content">
+            <p class="hero-label">&#10022; Open to Internship Opportunities</p>
+
+            <h1>
+              Hello, I'm
+              <span style="color: var(--accent-color)">
+                Hansanee Sewwandi.
+              </span>
+            </h1>
+
+            <h2 class="hero-role">Software Engineering Undergraduate</h2>
+
+            <p class="hero-description">
+              Passionate about software development and creating innovative,
+              functional and user-friendly digital experiences.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#projects" class="btn-primary"> My Projects &#8599; </a>
+
+              <a href="assets/documents/cv.pdf" class="btn-secondary" download>
+                Download CV &#8595;
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!--Projects-->
+
+        <!-- Featured Projects -->
+        <section id="projects">
+          <div class="section-heading">
+            <p class="section-label">PORTFOLIO</p>
+
+            <h2>Featured Projects</h2>
+
+            <p class="section-description">
+              A selection of my software development projects and practical
+              applications.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 01 -->
+            <article class="project-card">
+              <img
+                src="assets/images/hslora.png"
+                alt="HSLora Events management website"
+                loading="lazy"
+              />
+
+              <div class="project-content">
+                <p class="project-category">Web Application</p>
+
+                <h3>HSLora Events</h3>
+
+                <p class="project-description">
+                  An event management platform with event booking, quotations
+                  and payment functionality.
+                </p>
+
+                <div class="project-tags">
+                  <span>React</span>
+                  <span>Node.js</span>
+                  <span>Express.js</span>
+                </div>
+
+                <span class="project-link"> Private Repository </span>
+              </div>
+            </article>
+
+            <!-- Project 02 -->
+            <article class="project-card">
+              <img
+                src="assets/images/globetrek.png"
+                alt="Globe Trek travel project"
+                loading="lazy"
+              />
+
+              <div class="project-content">
+                <p class="project-category">Travel & Tourism</p>
+
+                <h3>Globe Trek</h3>
+
+                <p class="project-description">
+                  A software project focused on travel and tourism.
+                </p>
+
+                <a
+                  href="https://github.com/hansaneesewwandi/globetrek-adventures"
+                  class="project-link"
+                >
+                  View Project &#8599;
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about">
+          <div class="section-heading">
+            <p class="section-label">ABOUT ME</p>
+
+            <h2>Turning ideas into practical digital solutions.</h2>
+          </div>
+
+          <div class="about-content">
+            <p>
+              I am a Software Engineering undergraduate with a strong interest
+              in software development, web technologies and problem-solving.
+            </p>
+
+            <p>
+              Through my academic and personal projects, I have gained practical
+              experience in designing and developing software applications.
+            </p>
+
+            <p>
+              I am committed to continuous learning and currently seeking an
+              internship opportunity to enhance my technical and professional
+              skills.
+            </p>
+
+            <a href="assets/documents/cv.pdf" class="btn-primary" download>
+              Download CV &#8595;
+            </a>
+          </div>
+        </section>
+
+        <!-- Education Section -->
+
+        <!-- Education Section -->
+        <section id="education">
+          <div class="section-heading">
+            <p class="section-label">ACADEMIC BACKGROUND</p>
+            <h2>Education</h2>
+          </div>
+
+          <div class="education-grid">
+            <!-- Education 01 -->
+            <article class="education-card">
+              <p class="education-status">Dec 2026 – Present</p>
+
+              <h3>BSc (Hons) in Software Engineering</h3>
+
+              <p class="institution-name">ICBT Campus, Kandy</p>
+
+              <p class="education-description">Currently Pursuing</p>
+            </article>
+
+            <!-- Education 02 -->
+            <article class="education-card">
+              <p class="education-status">Feb 2025 – Nov 2026</p>
+
+              <h3>Higher Diploma in Software Engineering</h3>
+
+              <p class="institution-name">ICBT Campus, Kandy</p>
+
+              <p class="education-description">Grade: Merit</p>
+            </article>
+
+            <!-- Education 03 -->
+            <article class="education-card">
+              <p class="education-status">Jan 2025 – Aug 2025</p>
+
+              <h3>
+                International Diploma in Information and Communication
+                Technology – Level 3
+              </h3>
+
+              <p class="institution-name">ICBT Campus, Kandy</p>
+
+              <p class="education-description">Completed</p>
+            </article>
+
+            <!-- Education 04 -->
+            <article class="education-card">
+              <p class="education-status">2023 Examination / 2024</p>
+
+              <h3>G.C.E. Advanced Level – Mathematics Stream</h3>
+
+              <p class="institution-name">Seethadevi Girls' College, Kandy</p>
+
+              <p class="education-description">
+                Combined Mathematics, Physics and Chemistry
+              </p>
+            </article>
+
+            <!-- Education 05 -->
+            <article class="education-card">
+              <p class="education-status">2021 Examination / 2022</p>
+
+              <h3>G.C.E. Ordinary Level</h3>
+
+              <p class="institution-name">Seethadevi Girls' College, Kandy</p>
+
+              <p class="education-description">Completed</p>
+            </article>
+          </div>
+
+          <!-- Certifications -->
+
+          <div class="certifications">
+            <h2>Certifications</h2>
+
+            <article class="education-card">
+              <h3>Certificate in Office Application Course</h3>
+
+              <p class="institution-name">
+                Computer Resource Center – Denuwara Zone, Pilimathalawa
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills">
+          <div class="section-heading">
+            <p class="section-label">TECHNICAL EXPERTISE</p>
+
+            <h2>Technical Skills</h2>
+
+            <p class="section-description">
+              Technologies and tools used in my academic and personal projects.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card">
+              <img src="assets/icons/php.svg" alt="" class="skill-icon" />
+              <h3>PHP</h3>
+            </article>
+
+            <article class="skill-card">
+              <img src="assets/icons/html5.svg" alt="" class="skill-icon" />
+              <h3>HTML5</h3>
+            </article>
+
+            <article class="skill-card">
+              <img src="assets/icons/css3.svg" alt="" class="skill-icon" />
+              <h3>CSS3</h3>
+            </article>
+
+            <article class="skill-card">
+              <img
+                src="assets/icons/javascript.svg"
+                alt=""
+                class="skill-icon"
+              />
+              <h3>JavaScript</h3>
+            </article>
+
+            <article class="skill-card">
+              <img src="assets/icons/java.svg" alt="" class="skill-icon" />
+              <h3>Java</h3>
+            </article>
+
+            <article class="skill-card">
+              <img src="assets/icons/react.svg" alt="" class="skill-icon" />
+              <h3>React</h3>
+            </article>
+
+            <article class="skill-card">
+              <img src="assets/icons/nodejs.svg" alt="" class="skill-icon" />
+              <h3>Node.js</h3>
+            </article>
+
+            <article class="skill-card">
+              <img
+                src="assets/icons/express.svg"
+                class="skill-icon white-icon"
+                alt="Express.js"
+              />
+              <h3>Express.js</h3>
+            </article>
+
+            <article class="skill-card">
+              <img
+                src="assets/icons/github.svg"
+                class="skill-icon white-icon"
+                alt="GitHub"
+              />
+              <h3>Git &amp; GitHub</h3>
+            </article>
+          </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials">
+          <div class="section-heading">
+            <p class="section-label">RECOMMENDATIONS</p>
+
+            <h2>Testimonials</h2>
+
+            <p class="section-description">
+              Feedback from lecturers and project collaborators.
+            </p>
+          </div>
+
+          <div class="testimonials-grid">
+            <!-- Testimonial 01 -->
+            <article class="testimonial-card">
+              <span class="quote-symbol">&#10077;</span>
+
+              <blockquote>
+                <p>Recommendation pending.</p>
+              </blockquote>
+
+              <div class="testimonial-author">
+                <div class="author-avatar">L</div>
+
+                <div>
+                  <h3>Lecturer</h3>
+                  <p>Academic Recommendation</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Testimonial 02 -->
+            <article class="testimonial-card">
+              <span class="quote-symbol">&#10077;</span>
+
+              <blockquote>
+                <p>Recommendation pending.</p>
+              </blockquote>
+
+              <div class="testimonial-author">
+                <div class="author-avatar">T</div>
+
+                <div>
+                  <h3>Project Teammate</h3>
+                  <p>Project Collaboration</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+          <div class="section-heading">
+            <p class="section-label">CONTACT</p>
+
+            <h2>Get in Touch</h2>
+
+            <p class="section-description">
+              Open to internship opportunities, professional connections and
+              project collaborations.
+            </p>
+          </div>
+
+          <form
+            class="contact-form"
+            id="contact-form"
+            action="https://formspree.io/f/maejwdeb"
+            method="POST"
+          >
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Enter your email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Enter subject"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary">
+              Send Message &#8599;
             </button>
 
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <section class="hero section" id="home">
-            <div class="container hero-grid">
-                <div class="hero-content reveal">
-                    <p class="eyebrow">Hello, I’m</p>
-                    <h1>Hansanee <span>Sewwandi</span></h1>
-                    <h2>Software Engineering Undergraduate</h2>
-
-                    <p class="hero-description">
-                        I am a motivated software engineering student interested in web development,
-                        programming, databases, and building practical software solutions.
-                    </p>
-
-                    <div class="hero-actions">
-                        <a class="button primary-button" href="#contact">Contact Me</a>
-                        <a class="button secondary-button" href="https://github.com/hansaneesewwandi" target="_blank" rel="noopener noreferrer">
-                            View GitHub
-                        </a>
-                    </div>
-
-                    <div class="quick-details">
-                        <span>Kandy, Sri Lanka</span>
-                        <span>Open to learning opportunities</span>
-                    </div>
-                </div>
-
-                <div class="hero-image-wrapper reveal">
-                    <div class="image-shape"></div>
-                    <img src="assets/hansanee-profile.png" alt="Hansanee Sewwandi" class="hero-image">
-                </div>
-            </div>
+            <p id="form-status" role="status"></p>
+          </form>
         </section>
+      </main>
 
-        <section class="section about-section" id="about">
-            <div class="container two-column">
-                <div class="section-heading reveal">
-                    <p class="section-label">About Me</p>
-                    <h2>Building knowledge through practical experience</h2>
-                </div>
+      <!-- Footer Section -->
+      <footer id="footer">
+        <div class="footer-content">
+          <p>&copy; 2026 Hansanee Sewwandi. All rights reserved.</p>
 
-                <div class="about-content reveal">
-                    <p>
-                        I am a motivated and enthusiastic Higher Diploma student in Computing and
-                        Software Engineering with a strong interest in software development and web
-                        technologies.
-                    </p>
-                    <p>
-                        I have knowledge of HTML, CSS, JavaScript, Java, PHP, MySQL, and Git. I enjoy
-                        developing practical projects that strengthen my technical and problem-solving
-                        skills. I am a quick learner, a supportive team member, and always eager to
-                        take on new challenges.
-                    </p>
-
-                    <div class="about-cards">
-                        <article class="info-card">
-                            <strong>Current Study</strong>
-                            <span>Higher Diploma in Software Engineering</span>
-                        </article>
-                        <article class="info-card">
-                            <strong>Main Interests</strong>
-                            <span>Web development, programming and databases</span>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section education-section" id="education">
-            <div class="container">
-                <div class="section-heading centered reveal">
-                    <p class="section-label">Education</p>
-                    <h2>My academic journey</h2>
-                </div>
-
-                <div class="timeline">
-                    <article class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-top">
-                                <h3>Higher Diploma in Software Engineering</h3>
-                                <span>2025 – Present</span>
-                            </div>
-                            <h4>International College of Business and Technology | Kandy</h4>
-                            <p>
-                                Gaining practical and theoretical knowledge in programming,
-                                object-oriented concepts, system analysis and design, databases,
-                                and software development.
-                            </p>
-                        </div>
-                    </article>
-
-                    <article class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-top">
-                                <h3>Diploma in Information and Communication Technology</h3>
-                                <span>Jan 2025 – Aug 2025</span>
-                            </div>
-                            <h4>International College of Business and Technology | Kandy</h4>
-                            <p>
-                                Built a strong foundation in programming, computer fundamentals,
-                                databases, and basic system operations.
-                            </p>
-                        </div>
-                    </article>
-
-                    <article class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-top">
-                                <h3>G.C.E. Advanced Level</h3>
-                                <span>2022 – 2024</span>
-                            </div>
-                            <h4>Seethadevi Girls’ College | Kandy</h4>
-                        </div>
-                    </article>
-
-                    <article class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-top">
-                                <h3>G.C.E. Ordinary Level</h3>
-                                <span>2021 – 2022</span>
-                            </div>
-                            <h4>Seethadevi Girls’ College | Kandy</h4>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="section skills-section" id="skills">
-            <div class="container">
-                <div class="section-heading centered reveal">
-                    <p class="section-label">Skills</p>
-                    <h2>Technical knowledge and personal strengths</h2>
-                </div>
-
-                <div class="skills-grid">
-                    <article class="skill-card reveal">
-                        <h3>Programming</h3>
-                        <div class="skill-tags">
-                            <span>Java</span>
-                            <span>C++</span>
-                            <span>Python</span>
-                            <span>PHP</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </article>
-
-                    <article class="skill-card reveal">
-                        <h3>Web Development</h3>
-                        <div class="skill-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>PHP</span>
-                        </div>
-                    </article>
-
-                    <article class="skill-card reveal">
-                        <h3>Database & Engineering</h3>
-                        <div class="skill-tags">
-                            <span>MySQL</span>
-                            <span>SQL Fundamentals</span>
-                            <span>OOP</span>
-                            <span>System Analysis</span>
-                            <span>SDLC</span>
-                        </div>
-                    </article>
-
-                    <article class="skill-card reveal">
-                        <h3>Soft Skills</h3>
-                        <div class="skill-tags">
-                            <span>Teamwork</span>
-                            <span>Communication</span>
-                            <span>Time Management</span>
-                            <span>Leadership</span>
-                            <span>Problem Solving</span>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="languages reveal">
-                    <h3>Languages</h3>
-                    <div>
-                        <span><strong>Sinhala:</strong> Native</span>
-                        <span><strong>English:</strong> Intermediate</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section contact-section" id="contact">
-            <div class="container contact-card reveal">
-                <div>
-                    <p class="section-label">Contact</p>
-                    <h2>Let’s connect</h2>
-                    <p>
-                        I am interested in opportunities that help me learn, improve my skills,
-                        and gain practical software engineering experience.
-                    </p>
-                </div>
-
-                <div class="contact-links">
-                    <a href="mailto:sewwandih888@gmail.com">
-                        <span>Email</span>
-                        sewwandih888@gmail.com
-                    </a>
-                    <a href="https://github.com/hansaneesewwandi" target="_blank" rel="noopener noreferrer">
-                        <span>GitHub</span>
-                        github.com/hansaneesewwandi
-                    </a>
-                    <a href="https://www.linkedin.com/in/hansanee-sewwandi-se/" target="_blank" rel="noopener noreferrer">
-                        <span>LinkedIn</span>
-                        Hansanee Sewwandi
-                    </a>
-                    <div class="contact-location">
-                        <span>Location</span>
-                        Kandy, Sri Lanka
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container">
-            <p>© <span id="currentYear"></span> Hansanee Sewwandi. All rights reserved.</p>
+          <a href="#home" class="back-to-top"> Back to Top &#8593; </a>
         </div>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
+      </footer>
+    </div>
+    <!--External JavaScript-->
+    <script src="js/script.js" defer></script>
+  </body>
 </html>
